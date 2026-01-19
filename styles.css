@@ -208,28 +208,47 @@ main section {
 }
 
 .books {
-  padding: 48px 0;
+  padding: 20px 0;
 }
 
 .books .section-head {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
+}
+
+.books .section-head h2 {
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+}
+
+.books .section-head p {
+  font-size: 0.9rem;
 }
 
 .books .book-track {
-  gap: 18px;
-  padding: 4px 2px 16px;
+  gap: 10px;
+  padding: 0 0 8px;
 }
 
 .books .book-card {
-  min-width: clamp(190px, 24vw, 240px);
+  flex: 0 0 clamp(140px, 18vw, 190px);
+  max-width: clamp(140px, 18vw, 190px);
+}
+
+.books .book-card h3 {
+  font-size: 1rem;
+}
+
+.books .book-meta {
+  font-size: 0.8rem;
 }
 
 .books .book-content {
-  padding: 16px;
+  padding: 12px;
+  gap: 6px;
 }
 
 .books .book-card img {
-  padding: 10px;
+  padding: 6px;
+  max-height: 220px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -611,9 +630,17 @@ main section {
   height: auto;
 }
 
+.hero-card .media-img {
+  width: clamp(160px, 32vw, 240px);
+  margin: 0 auto 16px;
+}
+
 .hero-card .media-img img {
   border-radius: 18px;
-  margin-bottom: 16px;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  margin-bottom: 0;
 }
 
 /* covers/headshot sizing */
