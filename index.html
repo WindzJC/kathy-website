@@ -1,0 +1,241 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title id="meta-title">Author | Official Site</title>
+    <meta id="meta-description" name="description" content="Premium author website." />
+    <meta name="theme-color" content="#0f1012" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta id="og-title" property="og:title" content="Author | Official Site" />
+    <meta id="og-description" property="og:description" content="Premium author website." />
+    <meta id="og-image" property="og:image" content="" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta id="tw-title" name="twitter:title" content="Author | Official Site" />
+    <meta id="tw-description" name="twitter:description" content="Premium author website." />
+    <meta id="tw-image" name="twitter:image" content="" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#top">Skip to content</a>
+
+    <div class="page">
+      <header class="site-header" role="banner">
+        <div class="container nav-wrap">
+          <a class="brand" href="#top" aria-label="Back to top">
+            <span class="brand-mark" id="brandMark" aria-hidden="true">A</span>
+            <div>
+              <p class="brand-name" id="brandName">Author Name</p>
+              <p class="brand-sub" id="brandSub">Author subtitle line</p>
+            </div>
+          </a>
+
+          <nav class="nav" aria-label="Primary">
+            <a href="#books">Books</a>
+            <a href="#media">Media</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <a
+            class="btn btn-primary"
+            id="headerBuyBtn"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            aria-label="Buy featured book"
+          >
+            Buy
+          </a>
+        </div>
+      </header>
+
+      <main id="top" tabindex="-1">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="container hero-grid">
+            <div class="hero-text">
+              <p class="eyebrow" id="heroEyebrow">Featured Book</p>
+
+              <h1 id="heroTitle">Featured Title</h1>
+              <p class="tagline" id="heroTagline">Short tagline</p>
+
+              <p class="hero-description" id="heroDescription">Featured description</p>
+              <p class="book-meta" id="heroSubtitle">Subtitle: —</p>
+
+              <div class="meta-grid">
+                <div>
+                  <p class="meta-label">ISBNs</p>
+                  <div id="heroIsbns"></div>
+                </div>
+                <div>
+                  <p class="meta-label">Location</p>
+                  <p id="heroLocation"></p>
+                </div>
+              </div>
+
+              <div class="cta-row">
+                <a
+                  class="btn btn-primary"
+                  id="heroBuyBtn"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Buy featured book"
+                >
+                  Buy
+                </a>
+                <a class="btn btn-ghost" href="#contact" aria-label="Go to contact section">Book</a>
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div class="media-img">
+                <img
+                  id="heroCover"
+                  src=""
+                  alt=""
+                  loading="eager"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                  data-fallback="1"
+                />
+              </div>
+              <div class="hero-card-details">
+                <p class="hero-card-title" id="heroCardTitle">Featured Title</p>
+                <p class="hero-card-sub" id="heroCardBlurb">Card blurb</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="books" id="books" aria-labelledby="booksTitle">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="booksTitle">Books &amp; Collections</h2>
+              <p id="booksSubtitle">Editorial catalog of published and forthcoming titles.</p>
+            </div>
+
+            <div class="carousel" aria-label="Book carousel">
+              <button
+                class="carousel-btn prev"
+                type="button"
+                aria-label="Scroll previous books"
+                aria-controls="bookViewport"
+              >
+                &#8592;
+              </button>
+
+              <div
+                class="carousel-viewport"
+                id="bookViewport"
+                tabindex="0"
+                role="region"
+                aria-label="Scrollable book list"
+              >
+                <div class="book-track" id="bookTrack"></div>
+              </div>
+
+              <button
+                class="carousel-btn next"
+                type="button"
+                aria-label="Scroll next books"
+                aria-controls="bookViewport"
+              >
+                &#8594;
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="media" id="media" aria-labelledby="mediaTitle">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="mediaTitle">Media Trailer</h2>
+              <p id="mediaSubtitle">Spoken-word visuals and storytelling moments.</p>
+            </div>
+
+            <div class="media-shell" id="mediaShell">
+              <div class="media-fallback" id="mediaFallback">Trailer coming soon.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="aboutTitle">
+          <div class="container about-grid">
+            <div class="about-card">
+              <div class="media-img">
+                <img
+                  class="headshot"
+                  id="headshot"
+                  src=""
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                  data-fallback="1"
+                />
+              </div>
+            </div>
+
+            <div class="about-text">
+              <p class="eyebrow">About the Author</p>
+              <h2 id="aboutTitle">Author Name</h2>
+              <p class="tagline" id="aboutTagline">Short tagline</p>
+
+              <div id="aboutBio" class="about-bio"></div>
+
+              <p class="about-meta" id="aboutLocation"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact" id="contact" aria-labelledby="contactTitle">
+          <div class="container contact-card">
+            <div>
+              <p class="eyebrow">Connect</p>
+              <h2 id="contactTitle">Bookings &amp; Speaking</h2>
+              <p id="contactSub">Reach out for events, interviews, and press.</p>
+            </div>
+
+            <div class="contact-details">
+              <a class="text-link" id="contactEmail" href="mailto:" aria-label="Email the author"></a>
+              <a
+                class="btn btn-ghost"
+                id="contactBooking"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open booking or press link"
+              >
+                Booking / Press
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" role="contentinfo">
+        <div class="container footer-grid">
+          <p><span aria-hidden="true">©</span> <span id="year"></span> <span id="footerName"></span>. All rights reserved.</p>
+          <p id="footerLocation"></p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
