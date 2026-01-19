@@ -9,7 +9,7 @@ const SITE = {
     location: "New Jersey, USA",
     longBio:
       "ShTruth Poetry is a Christian author from New Jersey who writes to encourage people of all ages and to share the gospel of Jesus Christ. Her work is faith-based, rooted in Scripture, and focused on helping others face fear, build self-love, and push through personal obstacles.\n\nShe’s been writing since childhood and views writing as both a personal outlet and a ministry—turning lived experiences into reflections and stories meant to strengthen and uplift readers.",
-    headshotUrl: "", // none found (fallback will show)
+    headshotUrl: "kathyphoto.png",
     brandMark: "ST",
   },
   featured: {
